@@ -119,6 +119,35 @@
       }
     },
     {
+      "id": "6840391679",
+      "name": "Velvet",
+      "album_type": "single",
+      "release_date": "2026-10-30",
+      "total_tracks": 1,
+      "images": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/d3/ad/83d3ad68-5fed-80cd-0d82-8d890e93ab3d/1711357.jpg/600x600bb.jpg"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/search/Velvet%20Uxban"
+      },
+      "artists": [
+        {
+          "id": "1757422943",
+          "name": "Uxban"
+        }
+      ],
+      "featuring": [],
+      "featuredOn": false,
+      "primaryArtist": "Uxban",
+      "links": {
+        "spotify": "https://open.spotify.com/search/Velvet%20Uxban",
+        "appleMusic": "https://music.apple.com/us/album/velvet-single/6840391679?uo=4",
+        "youtubeMusic": ""
+      }
+    },
+    {
       "id": "6817164124",
       "name": "On You",
       "album_type": "single",
