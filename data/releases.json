@@ -30,6 +30,35 @@
       }
     },
     {
+      "id": "6849112813",
+      "name": "UXTRA",
+      "album_type": "album",
+      "release_date": "2026-04-06",
+      "total_tracks": 11,
+      "images": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/04/0a/36040a62-48e8-7660-1206-2c0a61620a85/1834015.jpg/600x600bb.jpg"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/62Qw3eFdZ9SpvHqsVDKuDt"
+      },
+      "artists": [
+        {
+          "id": "1757422943",
+          "name": "Uxban"
+        }
+      ],
+      "featuring": [],
+      "featuredOn": false,
+      "primaryArtist": "Uxban",
+      "links": {
+        "spotify": "https://open.spotify.com/album/62Qw3eFdZ9SpvHqsVDKuDt",
+        "appleMusic": "https://music.apple.com/us/album/uxtra/6849112813?uo=4",
+        "youtubeMusic": ""
+      }
+    },
+    {
       "id": "6807649597",
       "name": "UX",
       "album_type": "album",
