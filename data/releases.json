@@ -119,6 +119,37 @@
   ],
   "singles": [
     {
+      "id": "6850401150",
+      "name": "Colorblind!",
+      "album_type": "single",
+      "release_date": "2026-12-11",
+      "total_tracks": 1,
+      "images": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/16/d8/cd16d8ce-1380-239b-352b-565bfb2442cb/1839848.jpg/600x600bb.jpg"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/search/Colorblind!%20Uxban"
+      },
+      "artists": [
+        {
+          "id": "1757422943",
+          "name": "Uxban"
+        }
+      ],
+      "featuring": [
+        "trav!"
+      ],
+      "featuredOn": false,
+      "primaryArtist": "Uxban",
+      "links": {
+        "spotify": "https://open.spotify.com/search/Colorblind!%20Uxban",
+        "appleMusic": "https://music.apple.com/us/album/colorblind-feat-trav-single/6850401150?uo=4",
+        "youtubeMusic": ""
+      }
+    },
+    {
       "id": "6840391679",
       "name": "Velvet",
       "album_type": "single",
